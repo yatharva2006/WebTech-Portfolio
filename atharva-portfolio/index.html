@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atharva Yadav — Frontend Developer</title>
+  <meta name="description" content="Portfolio of Atharva Yadav — Frontend Developer building responsive, interactive web applications with React, TypeScript, and Tailwind." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <header id="navbar">
+    <nav class="container nav">
+      <a href="#home" class="logo">
+        <span class="logo-icon"><i class="fa-solid fa-code"></i></span>
+        <span class="text-gradient">WebTech Portfolio</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn glass" aria-label="Toggle theme">
+          <i class="fa-solid fa-sun"></i>
+        </button>
+        <a href="#contact" class="btn btn-primary hire-btn">Hire me</a>
+        <button id="menuToggle" class="icon-btn glass mobile-only" aria-label="Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section id="home" class="hero">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <div class="container hero-grid">
+      <div class="hero-text animate-fade-up">
+        <span class="badge glass">
+          <span class="dot"></span> Available for freelance work
+        </span>
+        <h1>Hi, I'm <span class="text-gradient">Atharva</span></h1>
+        <h2 class="role"><span id="typing"></span><span class="cursor">|</span></h2>
+        <p class="lead">
+          I build responsive and interactive web applications with clean code,
+          elegant design, and a focus on delightful user experience.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">
+            View Projects <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="#contact" class="btn btn-glass">
+            <i class="fa-solid fa-envelope"></i> Contact Me
+          </a>
+        </div>
+
+        <div class="socials">
+          <a href="https://github.com/yatharva2006" target="_blank" rel="noreferrer" class="icon-btn glass"><i class="fa-brands fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/atharva-yadav-1a3303404/" target="_blank" rel="noreferrer" class="icon-btn glass"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://twitter.com" target="_blank" rel="noreferrer" class="icon-btn glass"><i class="fa-brands fa-twitter"></i></a>
+        </div>
+      </div>
+
+      <!-- Code card -->
+      <div class="code-card-wrap animate-float">
+        <div class="code-glow"></div>
+        <div class="code-card glass">
+          <div class="code-header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="filename">developer.js</span>
+          </div>
+<pre class="code-body"><code><span class="kw">const</span> <span class="var">developer</span> = {
+  name: <span class="str">'Atharva Yadav'</span>,
+  role: <span class="str">'Frontend Dev'</span>,
+  stack: [<span class="str">'HTML'</span>, <span class="str">'CSS'</span>, <span class="str">'JS'</span>, <span class="str">'React'</span>],
+  coffee: <span class="num">true</span>,
+  <span class="var">build</span>: () =&gt; (
+    <span class="str">'amazing UIs ✨'</span>
+  ),
+};</code></pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">About me</span>
+        <h2 class="text-gradient">Crafting code with purpose</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="lg">
+            I'm a passionate <strong>frontend developer</strong> with a love for turning
+            complex problems into clean, intuitive interfaces. With a foundation in modern
+            JavaScript and React, I build experiences that feel fast, fluid, and effortless.
+          </p>
+          <p>
+            I care deeply about performance, accessibility, and design fidelity. When I'm not
+            shipping pixels, I'm exploring new tools, reading about web platform features, or
+            contributing to open source.
+          </p>
+          <p>
+            <strong>My goal:</strong> to grow into a senior frontend engineer who builds
+            products people genuinely love using — combining engineering rigor with thoughtful design.
+          </p>
+        </div>
+
+        <div class="about-cards">
+          <div class="feature-card glass">
+            <span class="feature-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></span>
+            <div>
+              <h3>Clean Code</h3>
+              <p>Readable, modular, and well-tested.</p>
+            </div>
+          </div>
+          <div class="feature-card glass">
+            <span class="feature-icon"><i class="fa-solid fa-bullseye"></i></span>
+            <div>
+              <h3>User Focused</h3>
+              <p>Pixel perfect & accessible by default.</p>
+            </div>
+          </div>
+          <div class="feature-card glass">
+            <span class="feature-icon"><i class="fa-solid fa-rocket"></i></span>
+            <div>
+              <h3>Performance</h3>
+              <p>Optimized loads and 60fps interactions.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section id="skills" class="section">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">My toolkit</span>
+        <h2 class="text-gradient">Skills & Technologies</h2>
+      </div>
+
+      <div class="skills-grid" id="skillsGrid"></div>
+
+      <div class="glass also-card">
+        Also comfortable with:
+        <span class="strong">REST APIs, GraphQL, Vite, Jest, Framer Motion, Zustand, Redux Toolkit.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">Recent work</span>
+        <h2 class="text-gradient">Featured Projects</h2>
+      </div>
+      <div class="projects-grid" id="projectsGrid"></div>
+    </div>
+  </section>
+
+  <!-- ============ EXPERIENCE ============ -->
+  <section id="experience" class="section">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">Journey</span>
+        <h2 class="text-gradient">Experience & Training</h2>
+      </div>
+      <div class="timeline" id="timeline"></div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">Get in touch</span>
+        <h2 class="text-gradient">Let's build something</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p class="muted">
+            Have a project in mind, a role to fill, or just want to say hi? My inbox is always
+            open — I'll do my best to get back within 24 hours.
+          </p>
+
+          <a href="mailto:yatharva2006@gmail.com" class="contact-card glass">
+            <span class="feature-icon"><i class="fa-solid fa-envelope"></i></span>
+            <div><small>Email</small><p>yatharva2006@gmail.com</p></div>
+          </a>
+          <a href="tel:+918669662807" class="contact-card glass">
+            <span class="feature-icon"><i class="fa-solid fa-phone"></i></span>
+            <div><small>Phone</small><p>+91 86696 62807</p></div>
+          </a>
+          <a href="https://www.linkedin.com/in/atharva-yadav-1a3303404/" target="_blank" rel="noreferrer" class="contact-card glass">
+            <span class="feature-icon"><i class="fa-brands fa-linkedin-in"></i></span>
+            <div><small>LinkedIn</small><p>/in/atharva-yadav-1a3303404</p></div>
+          </a>
+          <a href="https://github.com/yatharva2006" target="_blank" rel="noreferrer" class="contact-card glass">
+            <span class="feature-icon"><i class="fa-brands fa-github"></i></span>
+            <div><small>GitHub</small><p>@yatharva2006</p></div>
+          </a>
+        </div>
+
+        <form id="contactForm" class="contact-form glass">
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" required />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required />
+          </div>
+          <div class="field">
+            <label for="msg">Message</label>
+            <textarea id="msg" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full" id="submitBtn">
+            <i class="fa-solid fa-paper-plane"></i> <span>Send message</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer>
+    <div class="container footer-row">
+      <p class="muted">
+        © <span id="year"></span> Atharva Yadav. Built with
+        <i class="fa-solid fa-heart" style="color:var(--primary)"></i> & vanilla JS.
+      </p>
+      <div class="socials">
+        <a href="https://github.com/yatharva2006" target="_blank" rel="noreferrer" class="icon-btn glass"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/atharva-yadav-1a3303404/" target="_blank" rel="noreferrer" class="icon-btn glass"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://twitter.com" target="_blank" rel="noreferrer" class="icon-btn glass"><i class="fa-brands fa-twitter"></i></a>
+        <a href="mailto:yatharva2006@gmail.com" class="icon-btn glass"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <button id="scrollTop" aria-label="Scroll to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
